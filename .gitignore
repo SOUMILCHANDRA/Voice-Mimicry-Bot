@@ -1,0 +1,16 @@
+# Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Model Cache
+.cache/
+
+# Audio Data
+samples/
+output.wav
+*.wav
+
+# IDE
+.vscode/
+.idea/
